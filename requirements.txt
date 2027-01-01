@@ -1,7 +1,0 @@
-instaloader>=4.16.2
-browser-cookie3>=0.20.1
-customtkinter>=6.0.0
-pillow>=13.0.0
-openpyxl>=3.1.5
-python-vlc>=3.0.21203
-pytest>=9.0.0
